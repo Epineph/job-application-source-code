@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$pagetitle$</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #172633;
+      background: white;
+      font: 1.05rem/1.53 "Source Sans 3", Calibri, Carlito, Arial, sans-serif;
+    }
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1, h2, h3 {
+      color: #153f50;
+      line-height: 1.18;
+      break-after: avoid;
+    }
+    h1 {
+      font-size: 2.1em;
+      margin: 0 0 .45em;
+      padding-bottom: .28em;
+      border-bottom: 1px solid #76929b;
+    }
+    h2 { font-size: 1.31em; margin: 1.15em 0 .28em; }
+    h3 { font-size: 1.09em; margin: .85em 0 .22em; }
+    p { margin: .52em 0; orphans: 2; widows: 2; }
+    ul, ol { margin: .4em 0 .55em; padding-left: 1.4em; }
+    li { margin: .15em 0; break-inside: avoid; }
+    a { color: #145467; text-underline-offset: .15em; }
+    @page { size: A4; margin: 18mm 20mm; }
+    @page full-cv {
+      @bottom-right {
+        content: counter(page) " / " counter(pages);
+        font: 9pt Arial, sans-serif;
+        color: #41525c;
+      }
+    }
+    @media print {
+      body { font-size: 11pt; line-height: 1.32; }
+      main { max-width: none; margin: 0; padding: 0; }
+      h1 { font-size: 23pt; }
+      h2 { font-size: 14pt; margin-top: .9em; }
+      p { margin: .45em 0; }
+      .cv, .application-military-analytics { font-size: 12pt; }
+      .cv { line-height: 1.4; }
+      .cv p { margin: .57em 0; }
+      .application-military-analytics { line-height: 1.46; }
+      .application-military-analytics main {
+        max-width: 153mm;
+        margin: 3mm auto 0;
+      }
+      .application-military-analytics p { margin: .7em 0; }
+      .cv-full { page: full-cv; }
+      .cv-full p { break-inside: avoid; }
+      .cv-full #uddannelse, .cv-full #education {
+        break-before: page;
+        margin-top: 0;
+      }
+    }
+  </style>
+</head>
+<body class="$document-kind$">
+  <main>
+$body$
+  </main>
+</body>
+</html>

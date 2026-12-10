@@ -1,0 +1,14 @@
+/private/
+/contact.json
+/out/
+/out-private/
+/dist/
+__pycache__/
+/private/
+/out/
+/out-private/
+/dist/
+*.gpg
+*.pgp
+*.7z
+__pycache__/
